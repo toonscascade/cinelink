@@ -43,6 +43,12 @@
           }
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "01435fee-8633-4f54-9da4-7df4379c6776"
+      }
+    },
+    "owner": "toonscascade"
   }
 }
