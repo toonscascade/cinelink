@@ -1,0 +1,27 @@
+{
+  "cli": {
+    "version": ">= 16.0.0"
+  },
+  "build": {
+    "base": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://ipmohcstypaljufnpkyg.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_hLPdrgbasX6ibCyO5aHM0w_A8wTePaw"
+      },
+      "android": {
+        "buildType": "apk",
+        "withoutCredentials": true
+      }
+    },
+    "preview": {
+      "extends": "base"
+    },
+    "preview_tv": {
+      "extends": "base",
+      "env": {
+        "EXPO_TV": "1"
+      }
+    }
+  }
+}

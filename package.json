@@ -1,0 +1,17 @@
+{
+  "name": "cinelink",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev -w @cinelink/backend",
+    "dev:app": "npm run start -w @cinelink/app",
+    "typecheck": "npm run typecheck -w @cinelink/backend && npm run typecheck -w @cinelink/app",
+    "test": "npm run test -w @cinelink/backend"
+  },
+  "overrides": {
+    "react-native": "npm:react-native-tvos@0.88.2-0"
+  }
+}
